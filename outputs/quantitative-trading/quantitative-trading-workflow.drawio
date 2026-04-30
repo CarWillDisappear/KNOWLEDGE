@@ -1,0 +1,184 @@
+<mxGraphModel background="#F2EFE8" grid="0" tooltips="0" connect="0" arrows="0" fold="0" page="0" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+  <root>
+    <mxCell id="0"/>
+    <mxCell id="1" parent="0"/>
+    
+    <!-- Outer Border -->
+    <mxCell id="border" value="" style="rounded=0;arcSize=3;fillColor=none;strokeColor=#B9B3AB;strokeWidth=1.5;pointerEvents=0;" vertex="1" parent="1">
+      <mxGeometry x="20" y="20" width="1614" height="1000" as="geometry"/>
+    </mxCell>
+    
+    <!-- Title -->
+    <mxCell id="title" value="量化交易策略开发与风险管理流程" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontStyle=1;fontSize=32;fontColor=#1F1F1C;" vertex="1" parent="1">
+      <mxGeometry x="80" y="40" width="1200" height="50" as="geometry"/>
+    </mxCell>
+    
+    <!-- Main Workflow -->
+    <mxCell id="n1" value="策略设计" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#E6E2DA;strokeColor=#8C867F;strokeWidth=1.8;fontColor=#2D2B28;fontSize=20;" vertex="1" parent="1">
+      <mxGeometry x="100" y="150" width="180" height="70" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="n2" value="数据获取与处理" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#E6E2DA;strokeColor=#8C867F;strokeWidth=1.8;fontColor=#2D2B28;fontSize=20;" vertex="1" parent="1">
+      <mxGeometry x="320" y="150" width="200" height="70" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="n3" value="回测验证" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#E6E2DA;strokeColor=#8C867F;strokeWidth=1.8;fontColor=#2D2B28;fontSize=20;" vertex="1" parent="1">
+      <mxGeometry x="560" y="150" width="180" height="70" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="n4" value="参数优化" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#E6E2DA;strokeColor=#8C867F;strokeWidth=1.8;fontColor=#2D2B28;fontSize=20;" vertex="1" parent="1">
+      <mxGeometry x="780" y="150" width="180" height="70" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="n5" value="前向测试" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#E6E2DA;strokeColor=#8C867F;strokeWidth=1.8;fontColor=#2D2B28;fontSize=20;" vertex="1" parent="1">
+      <mxGeometry x="1000" y="150" width="180" height="70" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="n6" value="实盘部署" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#E6E2DA;strokeColor=#8C867F;strokeWidth=1.8;fontColor=#2D2B28;fontSize=20;" vertex="1" parent="1">
+      <mxGeometry x="1220" y="150" width="180" height="70" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="n7" value="监控与调整" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#E6E2DA;strokeColor=#8C867F;strokeWidth=1.8;fontColor=#2D2B28;fontSize=20;" vertex="1" parent="1">
+      <mxGeometry x="650" y="280" width="200" height="70" as="geometry"/>
+    </mxCell>
+    
+    <!-- Risk Management Panel -->
+    <mxCell id="panel_risk" parent="1" style="rounded=1;whiteSpace=wrap;arcSize=4;fillColor=#FAF8F4;strokeColor=#8C867F;strokeWidth=2;fontSize=18;fontStyle=1;fontColor=#5F5A54;swimlane;startSize=63;horizontal=1;html=1;" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;风险管理体系&lt;/font&gt;" vertex="1">
+      <mxGeometry x="100" y="400" width="1300" height="500" as="geometry"/>
+    </mxCell>
+    
+    <!-- Risk Management Components -->
+    <mxCell id="r1" value="风险识别" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#EAF4FB;strokeColor=#6FA8D6;strokeWidth=1.8;fontColor=#2D2B28;fontSize=20;" vertex="1" parent="panel_risk">
+      <mxGeometry x="50" y="80" width="160" height="60" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="r2" value="风险度量" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#EAF4FB;strokeColor=#6FA8D6;strokeWidth=1.8;fontColor=#2D2B28;fontSize=20;" vertex="1" parent="panel_risk">
+      <mxGeometry x="250" y="80" width="160" height="60" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="r3" value="风险评估" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#EAF4FB;strokeColor=#6FA8D6;strokeWidth=1.8;fontColor=#2D2B28;fontSize=20;" vertex="1" parent="panel_risk">
+      <mxGeometry x="450" y="80" width="160" height="60" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="r4" value="风险控制" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#EAF4FB;strokeColor=#6FA8D6;strokeWidth=1.8;fontColor=#2D2B28;fontSize=20;" vertex="1" parent="panel_risk">
+      <mxGeometry x="650" y="80" width="160" height="60" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="r5" value="风险监控" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#EAF4FB;strokeColor=#6FA8D6;strokeWidth=1.8;fontColor=#2D2B28;fontSize=20;" vertex="1" parent="panel_risk">
+      <mxGeometry x="850" y="80" width="160" height="60" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="r6" value="风险报告" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#EAF4FB;strokeColor=#6FA8D6;strokeWidth=1.8;fontColor=#2D2B28;fontSize=20;" vertex="1" parent="panel_risk">
+      <mxGeometry x="1050" y="80" width="160" height="60" as="geometry"/>
+    </mxCell>
+    
+    <!-- Risk Control Methods -->
+    <mxCell id="rc1" value="止损策略" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#EEEAF9;strokeColor=#9A90D6;strokeWidth=1.8;fontColor=#2D2B28;fontSize=18;" vertex="1" parent="panel_risk">
+      <mxGeometry x="150" y="180" width="140" height="50" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="rc2" value="仓位管理" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#EEEAF9;strokeColor=#9A90D6;strokeWidth=1.8;fontColor=#2D2B28;fontSize=18;" vertex="1" parent="panel_risk">
+      <mxGeometry x="350" y="180" width="140" height="50" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="rc3" value="对冲策略" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#EEEAF9;strokeColor=#9A90D6;strokeWidth=1.8;fontColor=#2D2B28;fontSize=18;" vertex="1" parent="panel_risk">
+      <mxGeometry x="550" y="180" width="140" height="50" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="rc4" value="分散投资" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#EEEAF9;strokeColor=#9A90D6;strokeWidth=1.8;fontColor=#2D2B28;fontSize=18;" vertex="1" parent="panel_risk">
+      <mxGeometry x="750" y="180" width="140" height="50" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="rc5" value="风险预算" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#EEEAF9;strokeColor=#9A90D6;strokeWidth=1.8;fontColor=#2D2B28;fontSize=18;" vertex="1" parent="panel_risk">
+      <mxGeometry x="950" y="180" width="140" height="50" as="geometry"/>
+    </mxCell>
+    
+    <!-- Risk Metrics -->
+    <mxCell id="rm1" value="波动率" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#F8E9E1;strokeColor=#D88966;strokeWidth=1.8;fontColor=#2D2B28;fontSize=18;" vertex="1" parent="panel_risk">
+      <mxGeometry x="150" y="280" width="120" height="50" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="rm2" value="最大回撤" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#F8E9E1;strokeColor=#D88966;strokeWidth=1.8;fontColor=#2D2B28;fontSize=18;" vertex="1" parent="panel_risk">
+      <mxGeometry x="310" y="280" width="120" height="50" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="rm3" value="VaR" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#F8E9E1;strokeColor=#D88966;strokeWidth=1.8;fontColor=#2D2B28;fontSize=18;" vertex="1" parent="panel_risk">
+      <mxGeometry x="470" y="280" width="120" height="50" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="rm4" value="CVaR" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#F8E9E1;strokeColor=#D88966;strokeWidth=1.8;fontColor=#2D2B28;fontSize=18;" vertex="1" parent="panel_risk">
+      <mxGeometry x="630" y="280" width="120" height="50" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="rm5" value="夏普比率" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#F8E9E1;strokeColor=#D88966;strokeWidth=1.8;fontColor=#2D2B28;fontSize=18;" vertex="1" parent="panel_risk">
+      <mxGeometry x="790" y="280" width="140" height="50" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="rm6" value="索提诺比率" style="rounded=1;whiteSpace=wrap;arcSize=10;fillColor=#F8E9E1;strokeColor=#D88966;strokeWidth=1.8;fontColor=#2D2B28;fontSize=18;" vertex="1" parent="panel_risk">
+      <mxGeometry x="970" y="280" width="140" height="50" as="geometry"/>
+    </mxCell>
+    
+    <!-- Connections -->
+    <mxCell id="e1" edge="1" source="n1" target="n2" style="endArrow=open;endSize=14;edgeStyle=orthogonalEdgeStyle;strokeColor=#7A756E;strokeWidth=1.8;rounded=1;" parent="1">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="e2" edge="1" source="n2" target="n3" style="endArrow=open;endSize=14;edgeStyle=orthogonalEdgeStyle;strokeColor=#7A756E;strokeWidth=1.8;rounded=1;" parent="1">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="e3" edge="1" source="n3" target="n4" style="endArrow=open;endSize=14;edgeStyle=orthogonalEdgeStyle;strokeColor=#7A756E;strokeWidth=1.8;rounded=1;" parent="1">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="e4" edge="1" source="n4" target="n5" style="endArrow=open;endSize=14;edgeStyle=orthogonalEdgeStyle;strokeColor=#7A756E;strokeWidth=1.8;rounded=1;" parent="1">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="e5" edge="1" source="n5" target="n6" style="endArrow=open;endSize=14;edgeStyle=orthogonalEdgeStyle;strokeColor=#7A756E;strokeWidth=1.8;rounded=1;" parent="1">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="e6" edge="1" source="n6" target="n7" style="endArrow=open;endSize=14;edgeStyle=orthogonalEdgeStyle;strokeColor=#7A756E;strokeWidth=1.8;rounded=1;" parent="1">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="e7" edge="1" source="n7" target="n1" style="endArrow=open;endSize=14;edgeStyle=orthogonalEdgeStyle;strokeColor=#8E8982;strokeWidth=1.8;rounded=1;curved=1;" parent="1">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    
+    <!-- Risk Management Connections -->
+    <mxCell id="e8" edge="1" source="r1" target="r2" style="endArrow=open;endSize=14;edgeStyle=orthogonalEdgeStyle;strokeColor=#7A756E;strokeWidth=1.8;rounded=1;" parent="panel_risk">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="e9" edge="1" source="r2" target="r3" style="endArrow=open;endSize=14;edgeStyle=orthogonalEdgeStyle;strokeColor=#7A756E;strokeWidth=1.8;rounded=1;" parent="panel_risk">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="e10" edge="1" source="r3" target="r4" style="endArrow=open;endSize=14;edgeStyle=orthogonalEdgeStyle;strokeColor=#7A756E;strokeWidth=1.8;rounded=1;" parent="panel_risk">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="e11" edge="1" source="r4" target="r5" style="endArrow=open;endSize=14;edgeStyle=orthogonalEdgeStyle;strokeColor=#7A756E;strokeWidth=1.8;rounded=1;" parent="panel_risk">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="e12" edge="1" source="r5" target="r6" style="endArrow=open;endSize=14;edgeStyle=orthogonalEdgeStyle;strokeColor=#7A756E;strokeWidth=1.8;rounded=1;" parent="panel_risk">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="e13" edge="1" source="r6" target="r1" style="endArrow=open;endSize=14;edgeStyle=orthogonalEdgeStyle;strokeColor=#8E8982;strokeWidth=1.8;rounded=1;curved=1;" parent="panel_risk">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    
+    <!-- Risk Management Integration -->
+    <mxCell id="e14" edge="1" source="panel_risk" target="n3" style="endArrow=open;endSize=14;edgeStyle=orthogonalEdgeStyle;strokeColor=#7FB08F;strokeWidth=1.8;rounded=1;" parent="1">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="e15" edge="1" source="panel_risk" target="n7" style="endArrow=open;endSize=14;edgeStyle=orthogonalEdgeStyle;strokeColor=#7FB08F;strokeWidth=1.8;rounded=1;" parent="1">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+  </root>
+</mxGraphModel>

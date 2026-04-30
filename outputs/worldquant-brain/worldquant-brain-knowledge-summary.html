@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorldQuant Brain 平台与量化学习知识总结</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        header {
+            background-color: #4a6fa5;
+            color: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin: 0;
+        }
+        h2 {
+            font-size: 1.8em;
+            color: #4a6fa5;
+            margin-top: 40px;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px;
+        }
+        h3 {
+            font-size: 1.4em;
+            color: #555;
+            margin-top: 30px;
+        }
+        p {
+            margin-bottom: 15px;
+        }
+        ul {
+            margin-bottom: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .section {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        .source {
+            font-style: italic;
+            color: #666;
+            margin-top: 10px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            background-color: #f0f0f0;
+            border-radius: 8px;
+            color: #666;
+        }
+        a {
+            color: #4a6fa5;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>WorldQuant Brain 平台与量化学习知识总结</h1>
+        <p>基于2026-04-14摄取的WorldQuant Brain新人指南内容</p>
+    </header>
+
+    <div class="section">
+        <h2>1. 核心概念体系</h2>
+        
+        <h3>Alpha因子</h3>
+        <ul>
+            <li><strong>定义</strong>：预测资产超额收益的核心逻辑，相当于一个"配方"，由一系列数学计算规则组成</li>
+            <li><strong>重要性</strong>：量化投资的核心，能够预测资产相对于市场基准的超额收益，为投资决策提供客观依据</li>
+            <li><strong>应用场景</strong>：WorldQuant Brain平台、量化交易策略、因子投资、学术研究</li>
+            <li><strong>来源</strong>：<a href="../../knowledge/concepts/concept-alpha-factor.md">concept-alpha-factor.md</a></li>
+        </ul>
+
+        <h3>WorldQuant Brain平台</h3>
+        <ul>
+            <li><strong>定义</strong>：一个量化研究平台，允许用户开发、测试和提交Alpha因子，为量化投资提供数据和工具支持</li>
+            <li><strong>重要性</strong>：提供庞大的历史市场数据、内置丰富的运算符和工具、专业的回测系统</li>
+            <li><strong>应用场景</strong>：量化学习、因子开发、量化竞赛、学术研究</li>
+            <li><strong>来源</strong>：<a href="../../knowledge/concepts/concept-worldquant-brain.md">concept-worldquant-brain.md</a></li>
+        </ul>
+
+        <h3>量化学习路径</h3>
+        <ul>
+            <li><strong>定义</strong>：从零基础到成为专业量化研究者的系统化学习过程</li>
+            <li><strong>重要性</strong>：提供清晰的学习方向和目标，帮助学习者循序渐进地掌握量化技能</li>
+            <li><strong>阶段</strong>：基础技能期（2-4周）、核心知识学习、工具适配</li>
+            <li><strong>来源</strong>：<a href="../../knowledge/concepts/concept-quantitative-learning-path.md">concept-quantitative-learning-path.md</a></li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>2. 平台体系</h2>
+        
+        <h3>核心功能</h3>
+        <ul>
+            <li><strong>数据资源</strong>：庞大的历史市场数据，为因子开发提供基础</li>
+            <li><strong>工具支持</strong>：内置运算符和工具，降低开发门槛</li>
+            <li><strong>回测系统</strong>：专业的回测环境，验证因子有效性</li>
+            <li><strong>可视化工具</strong>：实时反馈和分析工具，帮助理解因子表现</li>
+            <li><strong>社区功能</strong>：经验分享和学习交流的平台</li>
+        </ul>
+
+        <h3>平台优势</h3>
+        <ul>
+            <li>内置运算符已覆盖大部分场景，零基础可先跳过Python编程</li>
+            <li>提供可视化工具与实时反馈，帮助用户理解因子表现</li>
+            <li>基于真实市场交易数据的环境，提高策略的实际应用性</li>
+            <li>有严格的因子提交规范，确保因子质量</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>3. 学习体系</h2>
+        
+        <h3>基础技能期（2-4周）</h3>
+        <ul>
+            <li>Python基础</li>
+            <li>金融市场基本概念</li>
+            <li>平台界面和操作熟悉</li>
+        </ul>
+
+        <h3>核心知识学习</h3>
+        <ul>
+            <li>Alpha模型：预测资产超额收益的核心逻辑</li>
+            <li>因子分析：通过量价、基本面等数据提炼有效因子</li>
+            <li>回测逻辑：用历史数据验证策略，避免未来函数陷阱</li>
+        </ul>
+
+        <h3>工具适配</h3>
+        <ul>
+            <li>平台内置运算符的应用</li>
+            <li>Python量化库的学习（进阶）</li>
+            <li>因子开发工具链的构建</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>4. 实践体系</h2>
+        
+        <h3>从0到1的量化成长路径</h3>
+        <ol>
+            <li><strong>注册并登录</strong>BRAIN平台</li>
+            <li><strong>熟悉</strong>平台界面和核心功能</li>
+            <li><strong>学习</strong>基础概念和工具</li>
+            <li><strong>开发</strong>第一个简单因子</li>
+            <li><strong>分析</strong>回测结果并优化</li>
+            <li><strong>持续</strong>学习和迭代</li>
+            <li><strong>建立</strong>稳定的因子开发流程</li>
+        </ol>
+
+        <h3>开发规范</h3>
+        <ul>
+            <li><strong>命名规范</strong>：防止命名冲突，提升代码可读性与维护性</li>
+            <li><strong>语法规范</strong>：正确使用平台内置函数和运算符</li>
+            <li><strong>常见错误避免</strong>：
+                <ul>
+                    <li>未定义变量（如使用<code>vol</code>而非<code>volume</code>）</li>
+                    <li>函数参数缺失</li>
+                    <li>逻辑错误</li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>5. 关键张力</h2>
+        <ul>
+            <li><strong>理论与实践的平衡</strong>：如何在学习理论知识的同时获得足够的实践经验</li>
+            <li><strong>短期结果与长期成长</strong>：如何平衡因子表现的短期结果与个人能力的长期成长</li>
+            <li><strong>因子有效性与市场适应性</strong>：如何应对因子在不同市场环境下的表现变化</li>
+            <li><strong>工具依赖与自主创新</strong>：如何在利用平台工具的同时保持策略的创新性</li>
+            <li><strong>学习曲线与心理预期</strong>：如何管理学习过程中的挫折感和期望</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>6. 开放问题</h2>
+        <ul>
+            <li>如何平衡理论学习与实践经验的关系</li>
+            <li>不同市场环境下Alpha因子的适应性</li>
+            <li>如何构建个人的因子库和研究框架</li>
+            <li>平台最新功能和工具的应用方法</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>7. 系统改进建议</h2>
+        
+        <h3>1. 知识体系扩展</h3>
+        <ul>
+            <li>增加更多关于Alpha因子具体类型和开发技巧的内容</li>
+            <li>补充平台最新功能和工具的使用指南</li>
+            <li>建立因子库和研究框架的最佳实践</li>
+        </ul>
+
+        <h3>2. 学习资源整合</h3>
+        <ul>
+            <li>整理推荐的学习资料和参考书籍</li>
+            <li>建立常见问题解答和故障排除指南</li>
+            <li>提供因子开发案例和代码示例</li>
+        </ul>
+
+        <h3>3. 社区互动机制</h3>
+        <ul>
+            <li>建立经验分享和学习交流的机制</li>
+            <li>组织线上或线下的学习小组和讨论</li>
+            <li>定期更新平台使用技巧和最佳实践</li>
+        </ul>
+
+        <h3>4. 工具链优化</h3>
+        <ul>
+            <li>开发辅助因子开发的工具和脚本</li>
+            <li>建立因子性能评估和分析的标准流程</li>
+            <li>提供因子组合和风险管理的工具支持</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>8. 相关资源</h2>
+        
+        <h3>原始材料</h3>
+        <ul>
+            <li><a href="../../raw/2026-04-14-worldquant-brain-newbie-guide-001.md">2026-04-14-worldquant-brain-newbie-guide-001.md</a> - WorldQuant Brain新人指南</li>
+        </ul>
+
+        <h3>结构化摘要</h3>
+        <ul>
+            <li><a href="../../knowledge/summaries/summary-2026-04-14-worldquant-brain-newbie-guide-001.md">summary-2026-04-14-worldquant-brain-newbie-guide-001.md</a> - WorldQuant Brain新人指南摘要</li>
+        </ul>
+
+        <h3>概念卡</h3>
+        <ul>
+            <li><a href="../../knowledge/concepts/concept-alpha-factor.md">concept-alpha-factor.md</a> - Alpha因子</li>
+            <li><a href="../../knowledge/concepts/concept-worldquant-brain.md">concept-worldquant-brain.md</a> - WorldQuant Brain平台</li>
+            <li><a href="../../knowledge/concepts/concept-quantitative-learning-path.md">concept-quantitative-learning-path.md</a> - 量化学习路径</li>
+        </ul>
+
+        <h3>主题页</h3>
+        <ul>
+            <li><a href="../../knowledge/topics/topic-worldquant-brain.md">topic-worldquant-brain.md</a> - WorldQuant Brain平台与量化学习</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>9. 索引</h2>
+        <ul>
+            <li>知识系统索引：<a href="../../knowledge/INDEX.md">INDEX.md</a></li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        <p>本总结基于2026-04-14摄取的WorldQuant Brain新人指南内容，按照知识系统规范进行消化和整理。</p>
+        <p>更新时间：2026-04-14</p>
+    </div>
+</body>
+</html>
